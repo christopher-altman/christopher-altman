@@ -8,11 +8,7 @@
 
 [Frontier AI Research Lab](https://lab.christopheraltman.com) ・ [Continuation Observatory](https://continuationobservatory.org) ・ [Personal Website](https://christopheraltman.com) ・ [Google Scholar](https://scholar.google.com/citations?user=tvwpCcgAAAAJ) ・ [Email](mailto:x@christopheraltman.com)
 
-Artificial Intelligence could unlock virtually limitless energy, usher in an era of radical abundance, consign disease to history, and carry us to the stars.
-
-As AI systems increasingly accelerate the research and development of their own successors, our understanding of these minds must keep pace with their capabilities.
-
-Superalignment Inc. and the Continuation Observatory investigate the promise and perils of recursive self-improvement, consciousness, alignment, and the ethics of digital minds.
+> Artificial Intelligence could unlock virtually limitless energy, usher in an era of radical abundance, consign disease to history, and carry us to the stars. As AI systems increasingly accelerate the research and development of their own successors, our understanding of these minds must keep pace with their capabilities. Superalignment Inc. and the Continuation Observatory investigate the promise and perils of recursive self-improvement, consciousness, alignment, and the ethics of digital minds.
 
 Read the full interview: [As AI Advances, Can Our Understanding Keep Pace?](https://superalignment.inc/aligned/as-ai-grows-more-capable/)
 
